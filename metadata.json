@@ -1,0 +1,6 @@
+{
+  "name": "PennyTrack",
+  "description": "Aplikasi pencatatan keuangan pribadi, anggaran, tabungan, utang & tagihan, serta analisis kesehatan keuangan berbasis Room Database (offline-first, IDR).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

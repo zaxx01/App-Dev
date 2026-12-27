@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">PennyTrack</string>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_transactions">Transaksi</string>
+    <string name="nav_budget">Anggaran</string>
+    <string name="nav_statistics">Statistik</string>
+    <string name="nav_profile">Profil</string>
+    <string name="action_add_transaction">Tambah transaksi</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_edit">Ubah</string>
+    <string name="currency_idr_prefix">Rp</string>
+</resources>
